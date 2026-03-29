@@ -1,0 +1,110 @@
+:root{
+--vh: 1vh;
+}
+
+body{
+margin:0;
+background:#0c3d75;
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+/* SCREENS */
+.screen{
+min-height: calc(var(--vh, 1vh) * 100);
+padding:20px;
+display:flex;
+flex-direction:column;
+align-items:center;
+overflow-y:auto;
+}
+
+.hidden{display:none;}
+
+.sectionTitle{
+font-family:'Montserrat';
+font-size:36px;
+}
+
+.gameOverTitle{
+font-family:'Montserrat';
+font-size:60px;
+color:#ffe600;
+}
+
+/* TEXT */
+.textBox{
+font-family:'Open Sans';
+max-width:700px;
+text-align:left;
+margin-top:20px;
+}
+
+/* BUTTONS */
+.buttonRow{
+margin-top:30px;
+margin-bottom:50px;
+}
+
+button{
+background:#ffe600;
+border:3px solid white;
+padding:15px 30px;
+border-radius:25px;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* GAME */
+#score{
+position:absolute;
+top:20px;
+left:20px;
+font-size:22px;
+font-weight:bold;
+}
+
+#gameCanvas{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#1e6ed6;
+touch-action:none;
+}
+
+/* QUIZ */
+.popup{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:white;
+color:black;
+padding:25px;
+border-radius:15px;
+max-width:90%;
+}
+
+.quizButton{
+display:block;
+margin:10px auto;
+padding:10px;
+background:#1e6ed6;
+color:white;
+border:none;
+border-radius:10px;
+}
+
+/* MOBILE */
+@media(max-width:700px){
+.sectionTitle{font-size:28px;}
+.gameOverTitle{font-size:40px;}
+
+button{
+width:80%;
+max-width:300px;
+}
+}
